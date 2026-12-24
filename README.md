@@ -1,23 +1,29 @@
 # Heart Disease Prediction Using Machine Learning
 
-## Overview
-This project predicts whether a patient has heart disease using Machine Learning algorithms.
+Predicts whether a patient is likely to have heart disease from clinical data.
 
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Streamlit
+## Dataset
+Source: [name and link]. [rows] records, [number] features.
+- values.csv: patient features
+- labels.csv: target (heart disease or not)
 
-## Models Used
-- Logistic Regression
-- Decision Tree
-- Random Forest
+## Approach
+1. Preprocessing: [missing values, encoding, scaling]
+2. Models: Logistic Regression, Decision Tree, Random Forest
+3. Tuning: [method and parameters]
 
-## Final Model
-Logistic Regression was selected as the final model after hyperparameter tuning.
+## Results (test set)
+| Model | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|
+| Logistic Regression | [ ] | [ ] | [ ] | [ ] |
+| Decision Tree | [ ] | [ ] | [ ] | [ ] |
+| Random Forest | [ ] | [ ] | [ ] | [ ] |
 
-## Run Streamlit App
+Logistic Regression was chosen because [reason].
 
-streamlit run app.py
+## Run locally
+    pip install -r requirements.txt
+    streamlit run app.py
+
+## Limitations
+For learning purposes only, not for medical diagnosis.
