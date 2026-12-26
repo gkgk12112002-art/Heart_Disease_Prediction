@@ -43,6 +43,25 @@ Although Random Forest and SVM achieved higher baseline accuracy, Logistic Regre
 
 Hyperparameter tuning used class balancing and the `liblinear` solver.
 
+
+## Run Locally
+
+1. Clone the repository:
+
+   git clone https://github.com/gkgk12112002-art/Heart_Disease_Prediction.git
+
+2. Navigate to the project folder:
+
+   cd Heart_Disease_Prediction
+
+3. Install dependencies:
+
+   pip install -r requirements.txt
+
+4. Run the Streamlit application:
+
+   streamlit run app.py
+
 ## Limitations
 
 - Relatively small dataset (180 records).
