@@ -2,28 +2,49 @@
 
 Predicts whether a patient is likely to have heart disease from clinical data.
 
+
 ## Dataset
-Source: [name and link]. [rows] records, [number] features.
-- values.csv: patient features
-- labels.csv: target (heart disease or not)
+
+- Total records: 180
+- Total columns: 15
+- Input files: `values.csv` and `labels.csv`
+- The two files were merged using `patient_id`.
+- Target: Binary classification (0 = No Disease, 1 = Heart Disease)
 
 ## Approach
-1. Preprocessing: [missing values, encoding, scaling]
-2. Models: Logistic Regression, Decision Tree, Random Forest
-3. Tuning: [method and parameters]
 
-## Results (test set)
-| Model | Accuracy | Precision | Recall | F1 |
-|---|---|---|---|---|
-| Logistic Regression | [ ] | [ ] | [ ] | [ ] |
-| Decision Tree | [ ] | [ ] | [ ] | [ ] |
-| Random Forest | [ ] | [ ] | [ ] | [ ] |
+1. Data loading and merging
+2. Data cleaning and exploratory data analysis
+3. Feature preprocessing and StandardScaler
+4. Train-test split
+5. Model comparison
+6. Hyperparameter tuning using GridSearchCV
+7. Model evaluation and prediction
 
-Logistic Regression was chosen because [reason].
+## Model Comparison
 
-## Run locally
-    pip install -r requirements.txt
-    streamlit run app.py
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 83.33% |
+| Decision Tree | 77.78% |
+| Random Forest | 86.11% |
+| Support Vector Machine | 86.11% |
+
+## Final Model – Optimized Logistic Regression
+
+- Accuracy: 83.33%
+- Precision (class 1): 89%
+- Recall (class 1): 80%
+- F1-score (class 1): 84%
+
+### Why Logistic Regression?
+
+Although Random Forest and SVM achieved higher baseline accuracy, Logistic Regression was selected for its interpretability, simplicity, and lower computational complexity.
+
+Hyperparameter tuning used class balancing and the `liblinear` solver.
 
 ## Limitations
-For learning purposes only, not for medical diagnosis.
+
+- Relatively small dataset (180 records).
+- Results may not generalize to larger patient populations.
+- The model is intended for educational purposes only and must not be used for medical diagnosis.
