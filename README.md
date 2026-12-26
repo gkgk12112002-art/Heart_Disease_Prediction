@@ -3,6 +3,12 @@
 Predicts whether a patient is likely to have heart disease from clinical data.
 
 
+## 🌐 Live Demo
+
+Try the deployed application:
+
+[Heart Disease Prediction – Live App](https://heartdiseasepredictiongit-yktcfhebqmdiwy98fjdygj.streamlit.app/)
+
 ## Dataset
 
 - Total records: 180
